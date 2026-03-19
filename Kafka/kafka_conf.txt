@@ -1,0 +1,19 @@
+Na tę chwilę te dwa tematy są niepotrzebne
+#etf-trades
+
+./kafka-topics.sh --bootstrap-server localhost:9092 --create --topic etf-trades  --partitions 3 --replication-factor 1  --config min.insync.replicas=1   --config retention.ms=86400000   --config retention
+.bytes=10737418240   --config segment.ms=3600000   --config segment.bytes=536870912   --config compression.type=snappy
+
+#etf-bars
+./kafka-topics.sh --bootstrap-server localhost:9092 --create --topic etf-bars --partitions 3 --replication-factor 1 --config min.insync.replicas=1 --config retention.ms=86400000   --config retention.ms=86400000 --config retention.bytes=10737418240 --config segment.ms=3600000 --config segment.bytes=536870912 --config compression.type=snappy
+
+Te poniżej są istotne
+
+#etf-quotes
+./kafka-topics.sh --bootstrap-server localhost:9092 --create --topic etf-quotes  --partitions 3 --replication-factor 1 --config min.insync.replicas=1   --config retention.ms=86400000   --config retention.ms=86400000 --config retention.bytes=10737418240 --config segment.ms=3600000 --config segment.bytes=536870912 --config compression.type=snappy
+
+#binance-quotes
+./kafka-topics.sh --bootstrap-server localhost:9092 --create --topic binance-quotes --partitions 3 --replication-factor 1 --config min.insync.replicas=1 --config retention.ms=86400000   --config retention.ms=86400000 --config retention.bytes=10737418240 --config segment.ms=3600000 --config segment.bytes=536870912 --config compression.type=snappy
+
+#w konsoli
+./kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic binance-quotes --from-beginning --property print.key=true --property key.separator=" | "
