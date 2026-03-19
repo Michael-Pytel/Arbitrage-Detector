@@ -87,6 +87,6 @@ Five functional tests were conducted to verify the system end-to-end:
 
 ## Authors
 
-- Maciej Momot
-- Jakub Półtorak
-- Michał Pytel 
+- [Maciej Momot](https://github.com/MaciejMomot)
+- [Jakub Półtorak](https://github.com/JakubPoltorak147)
+- [Michał Pytel](https://github.com/Michael-Pytel) 
